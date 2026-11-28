@@ -73,7 +73,7 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 ```
 [2d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): expand BazaarLink probe reports"
 [2d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): add inline BazaarLink model che"
-[2d ago]  committed      →  Oleglog/SlopAPI  "fix(protocols): improve Anthropic and OpenAI con"
+[3d ago]  committed      →  Oleglog/SlopAPI  "fix(protocols): improve Anthropic and OpenAI con"
 [1w ago]  committed      →  Oleglog/SlopAPI  "feat(admin): add configurable console path and h"
 [11w ago]  committed      →  olcrtc-forge  "feat: update dark theme to Abyss palette, upgrad"
 [11w ago]  committed      →  olcrtc-forge  "feat(app): change applicationId to org.olcrtc.fo"
