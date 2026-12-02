@@ -71,16 +71,16 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[5d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): expand BazaarLink probe reports"
-[5d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): add inline BazaarLink model che"
-[5d ago]  committed      →  Oleglog/SlopAPI  "fix(protocols): improve Anthropic and OpenAI con"
+[12h ago]  committed      →  Oleglog/SlopAPI  "fix(billing): apply model coefficients to quotas"
+[6d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): expand BazaarLink probe reports"
+[6d ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): add inline BazaarLink model che"
+[6d ago]  committed      →  Oleglog/SlopAPI  "fix(protocols): improve Anthropic and OpenAI con"
 [1w ago]  committed      →  Oleglog/SlopAPI  "feat(admin): add configurable console path and h"
 [11w ago]  committed      →  olcrtc-forge  "feat: update dark theme to Abyss palette, upgrad"
 [11w ago]  committed      →  olcrtc-forge  "feat(app): change applicationId to org.olcrtc.fo"
 [11w ago]  committed      →  olcrtc-forge  "ci: allowlist legacy sample commits in gitleaks"
 [11w ago]  committed      →  olcrtc-forge  "chore: remove unused non-library files from nati"
 [11w ago]  committed      →  olcrtc-forge  "ci: add workflow_dispatch to security checks"
-[11w ago]  committed      →  olcrtc-forge  "feat: use pure v3 handshake exclusively"
 ```
 <!-- ACTIVITY:END -->
 
