@@ -71,16 +71,16 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[1d ago]  committed      →  Oleglog/SlopAPI  "fix(billing): apply model coefficients to quotas"
+[8h ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
+[8h ago]  committed      →  juushimatsu.github.io  "Restore original gas giant appearance while keep"
+[9h ago]  committed      →  juushimatsu.github.io  "High-contrast 3D moving clouds and dramatic term"
+[9h ago]  committed      →  juushimatsu.github.io  "Fix skybox artifacts, lock full high quality on "
+[9h ago]  committed      →  juushimatsu.github.io  "Adaptive performance tiers and enriched deep spa"
+[9h ago]  committed      →  juushimatsu.github.io  "Add minimalist cosmic preloader with staged prog"
+[9h ago]  committed      →  juushimatsu.github.io  "Realistic gas giant burn-up and zero-lag final i"
+[9h ago]  committed      →  juushimatsu.github.io  "Cosmic 3D bio site"
+[2d ago]  committed      →  Oleglog/SlopAPI  "fix(billing): apply model coefficients to quotas"
 [1w ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): expand BazaarLink probe reports"
-[1w ago]  committed      →  Oleglog/SlopAPI  "feat(dashboard): add inline BazaarLink model che"
-[1w ago]  committed      →  Oleglog/SlopAPI  "fix(protocols): improve Anthropic and OpenAI con"
-[1w ago]  committed      →  Oleglog/SlopAPI  "feat(admin): add configurable console path and h"
-[11w ago]  committed      →  olcrtc-forge  "feat: update dark theme to Abyss palette, upgrad"
-[11w ago]  committed      →  olcrtc-forge  "feat(app): change applicationId to org.olcrtc.fo"
-[11w ago]  committed      →  olcrtc-forge  "ci: allowlist legacy sample commits in gitleaks"
-[11w ago]  committed      →  olcrtc-forge  "chore: remove unused non-library files from nati"
-[11w ago]  committed      →  olcrtc-forge  "ci: add workflow_dispatch to security checks"
 ```
 <!-- ACTIVITY:END -->
 
