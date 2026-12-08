@@ -71,16 +71,16 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[4d ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
-[4d ago]  committed      →  juushimatsu.github.io  "Restore original gas giant appearance while keep"
-[4d ago]  committed      →  juushimatsu.github.io  "High-contrast 3D moving clouds and dramatic term"
-[4d ago]  committed      →  juushimatsu.github.io  "Fix skybox artifacts, lock full high quality on "
-[4d ago]  committed      →  juushimatsu.github.io  "Adaptive performance tiers and enriched deep spa"
-[4d ago]  committed      →  juushimatsu.github.io  "Add minimalist cosmic preloader with staged prog"
-[4d ago]  committed      →  juushimatsu.github.io  "Realistic gas giant burn-up and zero-lag final i"
-[4d ago]  created branch  →  juushimatsu.github.io  "main"
-[4d ago]  committed      →  juushimatsu.github.io  "Cosmic 3D bio site"
-[6d ago]  committed      →  Oleglog/SlopAPI  "fix(billing): apply model coefficients to quotas"
+[3h ago]  committed      →  Oleglog/SlopAPI  "Add /terms page with liability allocation and fu"
+[5d ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
+[5d ago]  committed      →  juushimatsu.github.io  "Restore original gas giant appearance while keep"
+[5d ago]  committed      →  juushimatsu.github.io  "High-contrast 3D moving clouds and dramatic term"
+[5d ago]  committed      →  juushimatsu.github.io  "Fix skybox artifacts, lock full high quality on "
+[5d ago]  committed      →  juushimatsu.github.io  "Adaptive performance tiers and enriched deep spa"
+[5d ago]  committed      →  juushimatsu.github.io  "Add minimalist cosmic preloader with staged prog"
+[5d ago]  committed      →  juushimatsu.github.io  "Realistic gas giant burn-up and zero-lag final i"
+[5d ago]  created branch  →  juushimatsu.github.io  "main"
+[5d ago]  committed      →  juushimatsu.github.io  "Cosmic 3D bio site"
 ```
 <!-- ACTIVITY:END -->
 
