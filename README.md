@@ -71,9 +71,9 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[20h ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
-[20h ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
-[5d ago]  committed      →  Oleglog/SlopAPI  "Add ShareLLM market analysis userscript"
+[1d ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
+[1d ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
+[6d ago]  committed      →  Oleglog/SlopAPI  "Add ShareLLM market analysis userscript"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Harden web admin login rate limit with global ca"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Add /terms page with liability allocation and fu"
 [2w ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
