@@ -71,16 +71,16 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[3h ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
-[3h ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
+[7h ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
+[7h ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
 [5d ago]  committed      →  Oleglog/SlopAPI  "Add ShareLLM market analysis userscript"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Harden web admin login rate limit with global ca"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Add /terms page with liability allocation and fu"
-[1w ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
-[1w ago]  committed      →  juushimatsu.github.io  "Restore original gas giant appearance while keep"
-[1w ago]  committed      →  juushimatsu.github.io  "High-contrast 3D moving clouds and dramatic term"
-[1w ago]  committed      →  juushimatsu.github.io  "Fix skybox artifacts, lock full high quality on "
-[1w ago]  committed      →  juushimatsu.github.io  "Adaptive performance tiers and enriched deep spa"
+[2w ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
+[2w ago]  committed      →  juushimatsu.github.io  "Restore original gas giant appearance while keep"
+[2w ago]  committed      →  juushimatsu.github.io  "High-contrast 3D moving clouds and dramatic term"
+[2w ago]  committed      →  juushimatsu.github.io  "Fix skybox artifacts, lock full high quality on "
+[2w ago]  committed      →  juushimatsu.github.io  "Adaptive performance tiers and enriched deep spa"
 ```
 <!-- ACTIVITY:END -->
 
