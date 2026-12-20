@@ -71,8 +71,8 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[2d ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
-[2d ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
+[3d ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
+[3d ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Add ShareLLM market analysis userscript"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Harden web admin login rate limit with global ca"
 [1w ago]  committed      →  Oleglog/SlopAPI  "Add /terms page with liability allocation and fu"
