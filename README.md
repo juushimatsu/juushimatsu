@@ -71,14 +71,14 @@ Frontend      HTML5  ·  CSS3  ·  Bootstrap  ·  Electron
 
 <!-- ACTIVITY:START -->
 ```
-[6d ago]  committed      →  Oleglog/SlopAPI  "fix(api): log telegram-polling fetch cause and a"
-[6d ago]  committed      →  juushimatsu.github.io  "Enhance gas giant photorealism with asymmetric b"
-[6d ago]  committed      →  juushimatsu.github.io  "Overhaul gas giant shader with fine fluid bands,"
-[6d ago]  committed      →  juushimatsu.github.io  "Fix gas giant clouds, cross-device color consist"
-[1w ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
-[1w ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
+[1w ago]  committed      →  Oleglog/SlopAPI  "fix(api): log telegram-polling fetch cause and a"
+[1w ago]  committed      →  juushimatsu.github.io  "Enhance gas giant photorealism with asymmetric b"
+[1w ago]  committed      →  juushimatsu.github.io  "Overhaul gas giant shader with fine fluid bands,"
+[1w ago]  committed      →  juushimatsu.github.io  "Fix gas giant clouds, cross-device color consist"
+[2w ago]  committed      →  Oleglog/SlopAPI  "docs(runbook): record first Supabase DR restore "
+[2w ago]  committed      →  Oleglog/SlopAPI  "feat(perf,ratelimit,ci): cap SSE buffers/caches,"
 [2w ago]  committed      →  Oleglog/SlopAPI  "Add ShareLLM market analysis userscript"
-[2w ago]  committed      →  Oleglog/SlopAPI  "Harden web admin login rate limit with global ca"
+[3w ago]  committed      →  Oleglog/SlopAPI  "Harden web admin login rate limit with global ca"
 [3w ago]  committed      →  Oleglog/SlopAPI  "Add /terms page with liability allocation and fu"
 [3w ago]  committed      →  juushimatsu.github.io  "Remove ringShadow black stripes on gas giant and"
 ```
